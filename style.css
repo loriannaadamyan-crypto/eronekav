@@ -1,0 +1,60 @@
+/* Reset some default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and main layout */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Invitation card styling */
+.container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+.invitation h1 {
+    font-size: 2.5rem;
+    color: #333;
+    text-align: center;
+}
+
+.invitation p {
+    font-size: 1.2rem;
+    margin: 15px 0;
+    text-align: center;
+}
+
+#countdown {
+    font-weight: bold;
+    color: #e74c3c;
+    font-size: 2rem;
+}
+
+/* Countdown styling */
+#countdown span {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .invitation h1 {
+        font-size: 2rem;
+    }
+    .invitation p {
+        font-size: 1rem;
+    }
+}
